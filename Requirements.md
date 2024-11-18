@@ -1,10 +1,26 @@
 # Roles AND Permissions
 
 
-| Operation/role | Anonymous  | User | Admin | Moderator |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Create Initiative  | x  | Content Cell  | Content Cell  | Content Cell  |
-| Approve Initiative  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| View Initiative  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Edit Initiative  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Delete Initiative  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Operation / Role                 | Administrator | Moderator | User         |Anonymous    |
+|----------------------------------|:-------------:|:---------:|:------------:|:-----------:|
+| Create an initiative             | - [x]         | - [x]     | - [x]        | - [ ]       |
+| Edit own initiative              | - [x]         | - [x]     | - [x]        | - [ ]       |
+| Edit others' initiatives         | - [x]         | - [x]     | - [ ]        | - [ ]       |
+| Delete own initiative            | - [x]         | - [x]     | - [x]        | - [ ]       |
+| Delete others' initiatives       | - [x]         | - [x]     | - [ ]        | - [ ]       |
+| View all initiatives             | - [x]         | - [x]     | - [x]        | - [x]       |
+| Approve initiatives              | - [x]         | - [x]     | - [ ]        | - [ ]       |
+| Reject initiatives               | - [x]         | - [x]     | - [ ]        | - [ ]       |
+| Filtration initiatives           | - [x]         | - [x]     | - [x]        | - [x]       |
+| Add feedback on initiatives      | - [x]         | - [x]     | - [x]        | - [ ]       |
+| View feedback                    | - [x]         | - [x]     | - [x]        | - [x]       |
+| Create/Edit categories           | - [x]         | - [ ]     | - [ ]        | - [ ]       |
+| Rate initiatives                 | - [x]         | - [x]     | - [x]        | - [ ]       |
+| Comment on initiatives           | - [x]         | - [x]     | - [x]        | - [ ]       |
+| Manage user profiles             | - [x]         | - [ ]     | - [ ]        | - [ ]       |
+| Block user                       | - [x]         | - [ ]     | - [ ]        | - [ ]       |
+
+
+
+
+
