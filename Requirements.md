@@ -1,7 +1,7 @@
 # Roles AND Permissions
 
 
-| Operation / Role                 | Administrator | Moderator | User         |Anonymous    |
+| Operation / Role                 | Administrator | Moderator | Initiative Manager |Anonymous    |
 |----------------------------------|:-------------:|:---------:|:------------:|:-----------:|
 | Create an initiative             | - [x]         | - [x]     | - [x]        | - [ ]       |
 | Edit own initiative              | - [x]         | - [x]     | - [x]        | - [ ]       |
@@ -21,6 +21,7 @@
 | Block user                       | - [x]         | - [ ]     | - [ ]        | - [ ]       |
 
 
-
+Initiative Manager - is a person who creates initiative and support it in actual state
+User - is a person who utilized certain initiative and wants to share his personal feedback with others about his experience with his initiative
 
 
