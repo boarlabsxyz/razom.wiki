@@ -21,7 +21,7 @@
 | Block user                       | - [x]         | - [ ]     | - [ ]        | - [ ]       |
 
 
-Initiative Manager - is a person who creates initiative and support it in actual state
+Initiative Manager - is a person who creates initiative and support it in actual state <br>
 User - is a person who utilized certain initiative and wants to share his personal feedback with others about his experience with his initiative
 
 
