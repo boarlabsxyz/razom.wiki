@@ -21,7 +21,7 @@
 | Block user                       | - [x]         | - [ ]     | - [ ]        | - [ ]       |
 
 
-Initiative Manager - is a person who creates initiative and support it in actual state <br>
+Initiative Manager - is a person who creates initiative and support it in actual state (For example: it could be manager from Global Logic, who is creates initiative from the company and describes initiative from their perspective. So it is a 'third party' person from other company)<br>
 User - is a person who utilized certain initiative and wants to share his personal feedback with others about his experience with his initiative
 
 
