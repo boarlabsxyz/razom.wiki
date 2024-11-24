@@ -3,21 +3,21 @@
 
 | Operation / Role                 |[Administrator](#administrator-anchor) |[Moderator](#moderator-anchor) | [Initiative Manager](#initiative-manager-anchor) |[User](#user-anchor)    |[Anonymous](#anonymous-anchor)    |
 |----------------------------------|:-------------:|:---------:|:------------:|:-----------:|:-----------:|
-| Create an initiative             | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :x:       | :x:       |
-| Edit own initiative              | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :x:       | :x:       |
-| Edit others' initiatives         | :white_check_mark:         | :white_check_mark:     | :x:        | :x:       | :x:       |
-| Archive own initiative            | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :x:       | :x:       |
-| Archive others' initiatives       | :white_check_mark:         | :white_check_mark:     | :x:        | :x:       | :x:       |
+| Create an initiative             | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Edit own initiative              | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Edit others' initiatives         | :white_check_mark:         | :white_check_mark:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Archive own initiative            | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Archive others' initiatives       | :white_check_mark:         | :white_check_mark:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
 | View all initiatives             | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :white_check_mark:       | :white_check_mark:       |
-| Approve initiatives              | :white_check_mark:         | :white_check_mark:     | :x:        | :x:       | :x:       |
-| Reject initiatives               | :white_check_mark:         | :white_check_mark:     | :x:        | :x:       | :x:       |
+| Approve initiatives              | :white_check_mark:         | :white_check_mark:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Reject initiatives               | :white_check_mark:         | :white_check_mark:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
 | Filtration initiatives           | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :white_check_mark:       | :white_check_mark:       |
-| Add feedback/comment on initiatives      | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :white_check_mark:       | :x:       |
-| Approve feedback on initiatives      | :white_check_mark:         | :white_check_mark:     | :x:        | :x:       | :x:       |
+| Add feedback/comment on initiatives      | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :white_check_mark:       | :heavy_multiplication_x:       |
+| Approve feedback on initiatives      | :white_check_mark:         | :white_check_mark:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
 | View feedback                    | :white_check_mark:         | :white_check_mark:     | :white_check_mark:        | :white_check_mark:       | :white_check_mark:       |
-| Create/Edit categories           | :white_check_mark:         | :white_check_mark:     | :x:        | :x:       | :x:       |
-| Manage user profiles             | :white_check_mark:         | :x:     | :x:        | :x:       | :x:       |
-| Block user                       | :white_check_mark:         | :x:     | :x:        | :x:       | :x:       |
+| Create/Edit categories           | :white_check_mark:         | :white_check_mark:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Manage user profiles             | :white_check_mark:         | :heavy_multiplication_x:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
+| Block user                       | :white_check_mark:         | :heavy_multiplication_x:     | :heavy_multiplication_x:        | :heavy_multiplication_x:       | :heavy_multiplication_x:       |
 
 > [!NOTE]
 > Information about user roles<br>
