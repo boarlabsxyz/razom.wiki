@@ -1,1 +1,1 @@
-![bcg](https://github.com/user-attachments/assets/ab38e41d-12f5-4e57-8af7-8d31c02c12d1)
+![design-preview](https://github.com/user-attachments/assets/d5cb8746-0cdd-4901-89b8-47c7c6f61024)
